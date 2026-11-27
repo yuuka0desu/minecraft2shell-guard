@@ -1,0 +1,16 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="AGPL-3.0-only"
+[[mods]]
+modId="m2sguard"
+version="1.0.0"
+displayName="Minecraft2Shell Guard"
+description="Client font hinting mitigation. Does not fix all native font parser vulnerabilities."
+[[mixins]]
+config="m2sguard.fml.mixins.json"
+[[dependencies.m2sguard]]
+modId="minecraft"
+type="required"
+versionRange="[1.21,1.21.11],[26.1,26.3]"
+ordering="NONE"
+side="CLIENT"

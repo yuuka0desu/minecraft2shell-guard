@@ -1,0 +1,18 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>dev.m2sguard</groupId><artifactId>minecraft2shell-guard</artifactId><version>1.0.0</version>
+  <licenses><license><name>GNU Affero General Public License v3.0 only</name><url>https://www.gnu.org/licenses/agpl-3.0.html</url><distribution>repo</distribution></license></licenses>
+  <properties><maven.compiler.release>21</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding><project.build.outputTimestamp>2026-11-27T00:00:00Z</project.build.outputTimestamp></properties>
+  <repositories><repository><id>fabric</id><url>https://maven.fabricmc.net/</url></repository></repositories>
+  <dependencies>
+    <dependency><groupId>net.fabricmc</groupId><artifactId>sponge-mixin</artifactId><version>0.16.5+mixin.0.8.7</version><scope>provided</scope></dependency>
+    <dependency><groupId>org.ow2.asm</groupId><artifactId>asm-tree</artifactId><version>9.9.1</version><scope>provided</scope></dependency>
+    <dependency><groupId>org.ow2.asm</groupId><artifactId>asm-util</artifactId><version>9.9.1</version><scope>test</scope></dependency>
+    <dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId><version>5.11.4</version><scope>test</scope></dependency>
+  </dependencies>
+  <build><resources><resource><directory>src/main/resources</directory></resource><resource><directory>${project.basedir}</directory><includes><include>LICENSE</include></includes><targetPath>META-INF</targetPath></resource></resources><plugins>
+    <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.13.0</version><configuration><proc>none</proc></configuration></plugin>
+    <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-surefire-plugin</artifactId><version>3.5.2</version></plugin>
+    <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-jar-plugin</artifactId><version>3.4.2</version><configuration><archive><manifestEntries><MixinConfigs>m2sguard.fml.mixins.json</MixinConfigs><Implementation-Version>1.0.0</Implementation-Version></manifestEntries></archive></configuration></plugin>
+  </plugins></build>
+</project>

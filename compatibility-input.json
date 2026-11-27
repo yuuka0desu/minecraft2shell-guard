@@ -1,0 +1,504 @@
+{
+  "source": "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
+  "versions": [
+    {
+      "version": "26.3",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/daeed026145a189ff7234dcd8ed5b916dc18fa9b/26.3.json",
+      "metadata_sha1": "daeed026145a189ff7234dcd8ed5b916dc18fa9b",
+      "java": {
+        "component": "java-runtime-epsilon",
+        "majorVersion": 25
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\26.3\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0",
+        "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0:natives-macos",
+        "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0:natives-windows-arm64"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "com.mojang.blaze3d.platform.NativeImage": "com.mojang.blaze3d.platform.NativeImage",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "com.mojang.blaze3d.font.FreeTypeUtil": "com.mojang.blaze3d.font.FreeTypeUtil"
+      }
+    },
+    {
+      "version": "26.2",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/dac648b20a6ee96e94654edc70c44738031e432e/26.2.json",
+      "metadata_sha1": "dac648b20a6ee96e94654edc70c44738031e432e",
+      "java": {
+        "component": "java-runtime-epsilon",
+        "majorVersion": 25
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\26.2\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "com.mojang.blaze3d.platform.NativeImage": "com.mojang.blaze3d.platform.NativeImage",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "com.mojang.blaze3d.font.FreeTypeUtil": "com.mojang.blaze3d.font.FreeTypeUtil"
+      }
+    },
+    {
+      "version": "26.1.2",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/fe16af51181f0517f35969b56e125d21c21bdf3f/26.1.2.json",
+      "metadata_sha1": "fe16af51181f0517f35969b56e125d21c21bdf3f",
+      "java": {
+        "component": "java-runtime-epsilon",
+        "majorVersion": 25
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\26.1.2\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "com.mojang.blaze3d.platform.NativeImage": "com.mojang.blaze3d.platform.NativeImage",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "com.mojang.blaze3d.font.FreeTypeUtil": "com.mojang.blaze3d.font.FreeTypeUtil"
+      }
+    },
+    {
+      "version": "26.1.1",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/5600da20e0cfb0d749bdf737e9911e95356557f2/26.1.1.json",
+      "metadata_sha1": "5600da20e0cfb0d749bdf737e9911e95356557f2",
+      "java": {
+        "component": "java-runtime-epsilon",
+        "majorVersion": 25
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\26.1.1\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "com.mojang.blaze3d.platform.NativeImage": "com.mojang.blaze3d.platform.NativeImage",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "com.mojang.blaze3d.font.FreeTypeUtil": "com.mojang.blaze3d.font.FreeTypeUtil"
+      }
+    },
+    {
+      "version": "26.1",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/b8f6498ca1d64b8bdec8f9fa2c639b910121e574/26.1.json",
+      "metadata_sha1": "b8f6498ca1d64b8bdec8f9fa2c639b910121e574",
+      "java": {
+        "component": "java-runtime-epsilon",
+        "majorVersion": 25
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\26.1\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "com.mojang.blaze3d.platform.NativeImage": "com.mojang.blaze3d.platform.NativeImage",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "com.mojang.blaze3d.font.FreeTypeUtil": "com.mojang.blaze3d.font.FreeTypeUtil"
+      }
+    },
+    {
+      "version": "1.21.11",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/956b9b8bbce1d125e058b3f9a813f3fd448f1793/1.21.11.json",
+      "metadata_sha1": "956b9b8bbce1d125e058b3f9a813f3fd448f1793",
+      "java": {
+        "component": "java-runtime-delta",
+        "majorVersion": 21
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\1.21.11\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.3.3",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "fws",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph": "fws$a",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph$1": "fws$a$1",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$GlyphEntry": "fws$b",
+        "com.mojang.blaze3d.platform.NativeImage": "fyh",
+        "com.mojang.blaze3d.platform.NativeImage$Format": "fyh$a",
+        "com.mojang.blaze3d.platform.NativeImage$WriteCallback": "fyh$b",
+        "net.minecraft.client.gui.font.providers.FreeTypeUtil": "goi",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "gom",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition$Shift": "gom$a"
+      }
+    },
+    {
+      "version": "1.21.10",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/5381624d5077fc9ad71a8d5c6e10857a0a77a819/1.21.10.json",
+      "metadata_sha1": "5381624d5077fc9ad71a8d5c6e10857a0a77a819",
+      "java": {
+        "component": "java-runtime-delta",
+        "majorVersion": 21
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\1.21.10\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.3.3",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "frl",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph": "frl$a",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph$1": "frl$a$1",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$GlyphEntry": "frl$b",
+        "com.mojang.blaze3d.platform.NativeImage": "fsy",
+        "com.mojang.blaze3d.platform.NativeImage$Format": "fsy$a",
+        "com.mojang.blaze3d.platform.NativeImage$WriteCallback": "fsy$b",
+        "net.minecraft.client.gui.font.providers.FreeTypeUtil": "giq",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "giu",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition$Shift": "giu$a"
+      }
+    },
+    {
+      "version": "1.21.9",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/a3c310f2479e1ec6ebcb698dcf6b63b171d7e540/1.21.9.json",
+      "metadata_sha1": "a3c310f2479e1ec6ebcb698dcf6b63b171d7e540",
+      "java": {
+        "component": "java-runtime-delta",
+        "majorVersion": 21
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\1.21.9\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.3.3",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "frl",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph": "frl$a",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph$1": "frl$a$1",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$GlyphEntry": "frl$b",
+        "com.mojang.blaze3d.platform.NativeImage": "fsy",
+        "com.mojang.blaze3d.platform.NativeImage$Format": "fsy$a",
+        "com.mojang.blaze3d.platform.NativeImage$WriteCallback": "fsy$b",
+        "net.minecraft.client.gui.font.providers.FreeTypeUtil": "giq",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "giu",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition$Shift": "giu$a"
+      }
+    },
+    {
+      "version": "1.21.8",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/e41741935dd49b18206d2ff23f942363ab6338eb/1.21.8.json",
+      "metadata_sha1": "e41741935dd49b18206d2ff23f942363ab6338eb",
+      "java": {
+        "component": "java-runtime-delta",
+        "majorVersion": 21
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\1.21.8\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.3.3",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "flt",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph": "flt$a",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph$1": "flt$a$1",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$GlyphEntry": "flt$b",
+        "com.mojang.blaze3d.platform.NativeImage": "fnf",
+        "com.mojang.blaze3d.platform.NativeImage$Format": "fnf$a",
+        "com.mojang.blaze3d.platform.NativeImage$WriteCallback": "fnf$b",
+        "net.minecraft.client.gui.font.providers.FreeTypeUtil": "gay",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "gbc",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition$Shift": "gbc$a"
+      }
+    },
+    {
+      "version": "1.21.7",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/ed7218d53c8769d42202a904e82871b204c208aa/1.21.7.json",
+      "metadata_sha1": "ed7218d53c8769d42202a904e82871b204c208aa",
+      "java": {
+        "component": "java-runtime-delta",
+        "majorVersion": 21
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\1.21.7\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.3.3",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "fls",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph": "fls$a",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph$1": "fls$a$1",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$GlyphEntry": "fls$b",
+        "com.mojang.blaze3d.platform.NativeImage": "fne",
+        "com.mojang.blaze3d.platform.NativeImage$Format": "fne$a",
+        "com.mojang.blaze3d.platform.NativeImage$WriteCallback": "fne$b",
+        "net.minecraft.client.gui.font.providers.FreeTypeUtil": "gax",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "gbb",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition$Shift": "gbb$a"
+      }
+    },
+    {
+      "version": "1.21.6",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/f8d4e4edd5a74ab64e293ddf96b3b31e5011b8ef/1.21.6.json",
+      "metadata_sha1": "f8d4e4edd5a74ab64e293ddf96b3b31e5011b8ef",
+      "java": {
+        "component": "java-runtime-delta",
+        "majorVersion": 21
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\1.21.6\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.3.3",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "fls",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph": "fls$a",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph$1": "fls$a$1",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$GlyphEntry": "fls$b",
+        "com.mojang.blaze3d.platform.NativeImage": "fne",
+        "com.mojang.blaze3d.platform.NativeImage$Format": "fne$a",
+        "com.mojang.blaze3d.platform.NativeImage$WriteCallback": "fne$b",
+        "net.minecraft.client.gui.font.providers.FreeTypeUtil": "gax",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "gbb",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition$Shift": "gbb$a"
+      }
+    },
+    {
+      "version": "1.21.5",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/ba6b1560f374644944d17e9b15dbc234df4819df/1.21.5.json",
+      "metadata_sha1": "ba6b1560f374644944d17e9b15dbc234df4819df",
+      "java": {
+        "component": "java-runtime-delta",
+        "majorVersion": 21
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\1.21.5\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.3.3",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "fiv",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph": "fiv$a",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph$1": "fiv$a$1",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$GlyphEntry": "fiv$b",
+        "com.mojang.blaze3d.platform.NativeImage": "fkf",
+        "com.mojang.blaze3d.platform.NativeImage$Format": "fkf$a",
+        "com.mojang.blaze3d.platform.NativeImage$WriteCallback": "fkf$b",
+        "net.minecraft.client.gui.font.providers.FreeTypeUtil": "fxa",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "fxe",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition$Shift": "fxe$a"
+      }
+    },
+    {
+      "version": "1.21.4",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/bc751a219238bf1acdf4ca82b77bc5b19e6fc60b/1.21.4.json",
+      "metadata_sha1": "bc751a219238bf1acdf4ca82b77bc5b19e6fc60b",
+      "java": {
+        "component": "java-runtime-delta",
+        "majorVersion": 21
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\1.21.4\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.3.3",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "fdx",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph": "fdx$a",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph$1": "fdx$a$1",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$GlyphEntry": "fdx$b",
+        "com.mojang.blaze3d.platform.NativeImage": "fev",
+        "com.mojang.blaze3d.platform.NativeImage$Format": "fev$a",
+        "com.mojang.blaze3d.platform.NativeImage$InternalGlFormat": "fev$b",
+        "com.mojang.blaze3d.platform.NativeImage$WriteCallback": "fev$c",
+        "net.minecraft.client.gui.font.providers.FreeTypeUtil": "frw",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "fsa",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition$Shift": "fsa$a"
+      }
+    },
+    {
+      "version": "1.21.3",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/f04da6da6d4a1bbf25afb028d454a08a6a4e8d47/1.21.3.json",
+      "metadata_sha1": "f04da6da6d4a1bbf25afb028d454a08a6a4e8d47",
+      "java": {
+        "component": "java-runtime-delta",
+        "majorVersion": 21
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\1.21.3\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.3.3",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "feu",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph": "feu$a",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph$1": "feu$a$1",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$GlyphEntry": "feu$b",
+        "com.mojang.blaze3d.platform.NativeImage": "ffs",
+        "com.mojang.blaze3d.platform.NativeImage$Format": "ffs$a",
+        "com.mojang.blaze3d.platform.NativeImage$InternalGlFormat": "ffs$b",
+        "com.mojang.blaze3d.platform.NativeImage$WriteCallback": "ffs$c",
+        "net.minecraft.client.gui.font.providers.FreeTypeUtil": "fri",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "frm",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition$Shift": "frm$a"
+      }
+    },
+    {
+      "version": "1.21.2",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/152f5a94b6300eafa001a7d72ee17d4e1edef685/1.21.2.json",
+      "metadata_sha1": "152f5a94b6300eafa001a7d72ee17d4e1edef685",
+      "java": {
+        "component": "java-runtime-delta",
+        "majorVersion": 21
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\1.21.2\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.3.3",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "fet",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph": "fet$a",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph$1": "fet$a$1",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$GlyphEntry": "fet$b",
+        "com.mojang.blaze3d.platform.NativeImage": "ffr",
+        "com.mojang.blaze3d.platform.NativeImage$Format": "ffr$a",
+        "com.mojang.blaze3d.platform.NativeImage$InternalGlFormat": "ffr$b",
+        "com.mojang.blaze3d.platform.NativeImage$WriteCallback": "ffr$c",
+        "net.minecraft.client.gui.font.providers.FreeTypeUtil": "frh",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "frl",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition$Shift": "frl$a"
+      }
+    },
+    {
+      "version": "1.21.1",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/dfd8a7b2515a97eeea2c32af7645bc7794911eec/1.21.1.json",
+      "metadata_sha1": "dfd8a7b2515a97eeea2c32af7645bc7794911eec",
+      "java": {
+        "component": "java-runtime-delta",
+        "majorVersion": 21
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\1.21.1\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.3.3",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "ezp",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph": "ezp$a",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph$1": "ezp$a$1",
+        "com.mojang.blaze3d.platform.NativeImage": "faj",
+        "com.mojang.blaze3d.platform.NativeImage$Format": "faj$a",
+        "com.mojang.blaze3d.platform.NativeImage$InternalGlFormat": "faj$b",
+        "com.mojang.blaze3d.platform.NativeImage$WriteCallback": "faj$c",
+        "net.minecraft.client.gui.font.providers.FreeTypeUtil": "fln",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "flr",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition$Shift": "flr$a"
+      }
+    },
+    {
+      "version": "1.21",
+      "metadata_url": "https://piston-meta.mojang.com/v1/packages/f773a8163c8b7b47c7b7c15fc8ff02ccfadf87b8/1.21.json",
+      "metadata_sha1": "f773a8163c8b7b47c7b7c15fc8ff02ccfadf87b8",
+      "java": {
+        "component": "java-runtime-delta",
+        "majorVersion": 21
+      },
+      "client": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\versions\\1.21\\client.jar",
+      "freetype": [
+        "org.lwjgl:lwjgl-freetype:3.3.3",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+        "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+      ],
+      "targets": {
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider": "ezp",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph": "ezp$a",
+        "com.mojang.blaze3d.font.TrueTypeGlyphProvider$Glyph$1": "ezp$a$1",
+        "com.mojang.blaze3d.platform.NativeImage": "faj",
+        "com.mojang.blaze3d.platform.NativeImage$Format": "faj$a",
+        "com.mojang.blaze3d.platform.NativeImage$InternalGlFormat": "faj$b",
+        "com.mojang.blaze3d.platform.NativeImage$WriteCallback": "faj$c",
+        "net.minecraft.client.gui.font.providers.FreeTypeUtil": "fln",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition": "flr",
+        "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition$Shift": "flr$a"
+      }
+    }
+  ]
+}

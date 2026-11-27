@@ -1,0 +1,1500 @@
+[
+  {
+    "version": "26.3",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0",
+      "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0:natives-macos",
+      "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0:natives-windows-arm64"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "loadGlyph",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "copyFromFont",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeLibrariesBootstrap",
+        "method": "loadFreeType",
+        "call": "getLibrary()Lorg/lwjgl/system/SharedLibrary;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "getLibrary",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "describeError",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "destroy",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "26.2",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "loadGlyph",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "copyFromFont",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeLibrariesBootstrap",
+        "method": "loadFreeType",
+        "call": "getLibrary()Lorg/lwjgl/system/SharedLibrary;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "getLibrary",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "describeError",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "destroy",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "26.1.2",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "loadGlyph",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "copyFromFont",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "getLibrary",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "describeError",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "destroy",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "26.1.1",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "loadGlyph",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "copyFromFont",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "getLibrary",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "describeError",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "destroy",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "26.1",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "loadGlyph",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "copyFromFont",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "getLibrary",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "describeError",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "destroy",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "load",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "1.21.11",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.3.3",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "b",
+        "call": "FT_Done_Library(J)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "1.21.10",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.3.3",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "b",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "1.21.9",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.3.3",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "b",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "1.21.8",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.3.3",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "b",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "1.21.7",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.3.3",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "b",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "1.21.6",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.3.3",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "b",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "1.21.5",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.3.3",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "b",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "1.21.4",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.3.3",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "b",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "1.21.3",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.3.3",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "b",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "1.21.2",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.3.3",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "b",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "1.21.1",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.3.3",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "b",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Get_Char_Index(Lorg/lwjgl/util/freetype/FT_Face;J)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      }
+    ],
+    "live_status": "not_tested"
+  },
+  {
+    "version": "1.21",
+    "freetype": [
+      "org.lwjgl:lwjgl-freetype:3.3.3",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-linux",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64",
+      "org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86"
+    ],
+    "static_pass": true,
+    "patched_calls": 2,
+    "all_freetype_calls": [
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_New_Memory_Face(JLjava/nio/ByteBuffer;JLorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Get_Font_Format(Lorg/lwjgl/util/freetype/FT_Face;)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Select_Charmap(Lorg/lwjgl/util/freetype/FT_Face;I)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.TrueTypeGlyphProviderDefinition",
+        "method": "a",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Init_FreeType(Lorg/lwjgl/PointerBuffer;)I"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "a",
+        "call": "FT_Error_String(I)Ljava/lang/String;"
+      },
+      {
+        "class": "net.minecraft.client.gui.font.providers.FreeTypeUtil",
+        "method": "b",
+        "call": "FT_Done_Library(J)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.platform.NativeImage",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Pixel_Sizes(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "\u003cinit\u003e",
+        "call": "FT_Set_Transform(Lorg/lwjgl/util/freetype/FT_Face;Lorg/lwjgl/util/freetype/FT_Matrix;Lorg/lwjgl/util/freetype/FT_Vector;)V"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Get_Char_Index(Lorg/lwjgl/util/freetype/FT_Face;J)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Load_Glyph(Lorg/lwjgl/util/freetype/FT_Face;II)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "close",
+        "call": "FT_Done_Face(Lorg/lwjgl/util/freetype/FT_Face;)I"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Get_First_Char(Lorg/lwjgl/util/freetype/FT_Face;Ljava/nio/IntBuffer;)J"
+      },
+      {
+        "class": "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
+        "method": "a",
+        "call": "FT_Get_Next_Char(Lorg/lwjgl/util/freetype/FT_Face;JLjava/nio/IntBuffer;)J"
+      }
+    ],
+    "live_status": "not_tested"
+  }
+]

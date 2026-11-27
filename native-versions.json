@@ -1,0 +1,20 @@
+[
+  {
+    "instance": "fabric-1.21.1",
+    "dll": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\live\\fabric-1.21.1\\natives\\freetype.dll",
+    "sha256": "c0b73302f4d4f7ea372be946011daa77521304c00d96936742fd65fb18c34fc4",
+    "freetype": "2.13.2"
+  },
+  {
+    "instance": "fabric-1.21.11",
+    "dll": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\live\\fabric-1.21.11\\natives\\freetype.dll",
+    "sha256": "c0b73302f4d4f7ea372be946011daa77521304c00d96936742fd65fb18c34fc4",
+    "freetype": "2.13.2"
+  },
+  {
+    "instance": "fabric-26.3",
+    "dll": "C:\\Users\\Administrator\\Desktop\\test\\minecraft2shell-guard\\target\\live\\fabric-26.3\\natives\\freetype.dll",
+    "sha256": "cf79a6c3b6e8466fa9124ac795a6753512f6a715a768dc7d59b1de22ba19345b",
+    "freetype": "2.15.0"
+  }
+]

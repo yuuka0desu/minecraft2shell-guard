@@ -1,0 +1,12 @@
+{
+  "disclosure": {"url":"https://github.com/bikini/minecraft2shell","commit":"f4264aa078653cd8281080df836f38ec5d9f873d","use":"Read disclosure only; no exploit artifact executed or redistributed"},
+  "reference_designs": [
+    {"url":"https://github.com/aprilivy/HintFix","commit":"314f93b8f5335c43f216b66714a9d3a61f2d7479","use":"FreeType wrapper entrypoint reference"},
+    {"url":"https://github.com/sunrisemc-tw/minecraft2shell-fix","commit":"c87e6061b26c0bd3fcfbe28a4570a204a339b490","use":"Cross-loader Mixin and metadata approach reference; implementation independently written"}
+  ],
+  "official_metadata":"https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
+  "metadata_hashes":"compatibility-input.json",
+  "local_reuse":{"source":"apotheosis-paper/acceptance/window_station.py","use":"Copied owned-window-station test controller; renamed station and added SDL window support"},
+  "protection":"FT_LOAD_NO_HINTING | FT_LOAD_NO_AUTOHINT, with FT_LOAD_FORCE_AUTOHINT cleared",
+  "scope":"Temporary mitigation of font hinting execution chain, not a comprehensive FreeType parser fix"
+}

@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8.7","package":"dev.m2sguard.mixin.binding","plugin":"dev.m2sguard.GuardPlugin","compatibilityLevel":"JAVA_21","client":["FreeTypeMixin"],"injectors":{"defaultRequire":1}}

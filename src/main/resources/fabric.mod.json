@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "m2sguard",
+  "version": "1.0.0",
+  "name": "Minecraft2Shell Guard",
+  "description": "Disables FreeType hinting in the client. Mitigation, not a native parser security fix.",
+  "environment": "client",
+  "license": "AGPL-3.0-only",
+  "mixins": ["m2sguard.fabric.mixins.json"],
+  "depends": {"fabricloader": ">=0.16.0", "java": ">=21", "minecraft": [">=1.21 <=1.21.11", ">=26.1 <=26.3"]}
+}
